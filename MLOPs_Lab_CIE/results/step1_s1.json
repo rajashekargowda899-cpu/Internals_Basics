@@ -1,0 +1,18 @@
+{
+  "experiment_name": "buzzmetric-engagement-score",
+  "models": [
+    {
+      "name": "Lasso",
+      "mae": 2.4286,
+      "rmse": 2.9142
+    },
+    {
+      "name": "GradientBoosting",
+      "mae": 4.412,
+      "rmse": 5.0795
+    }
+  ],
+  "best_model": "Lasso",
+  "best_metric_name": "rmse",
+  "best_metric_value": 2.9142
+}

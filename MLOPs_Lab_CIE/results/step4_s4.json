@@ -1,0 +1,17 @@
+{
+  "health_endpoint": "/ping",
+  "predict_endpoint": "/estimate",
+  "port": 8080,
+  "health_response": {
+    "status": "running",
+    "model": "GradientBoosting",
+    "version": "1.0"
+  },
+  "test_input": {
+    "followers_count": 57374,
+    "post_hour": 14,
+    "has_media": 1,
+    "content_length": 288
+  },
+  "prediction": 59.9934
+}

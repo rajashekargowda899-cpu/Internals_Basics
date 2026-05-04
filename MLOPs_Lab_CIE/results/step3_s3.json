@@ -1,0 +1,12 @@
+{
+  "image_name": "buzzmetric-predictor",
+  "image_tag": "v1",
+  "base_image": "python:3.10-slim",
+  "test_input": {
+    "followers_count": 57374,
+    "post_hour": 14,
+    "has_media": 1,
+    "content_length": 288
+  },
+  "prediction": 59.9934
+}

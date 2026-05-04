@@ -1,0 +1,13 @@
+{
+  "search_type": "grid",
+  "n_folds": 5,
+  "total_trials": 27,
+  "best_params": {
+    "learning_rate": 0.01,
+    "max_depth": 3,
+    "n_estimators": 200
+  },
+  "best_mae": 4.3091,
+  "best_cv_mae": 6.347,
+  "parent_run_name": "tuning-buzzmetric"
+}
